@@ -1,38 +1,38 @@
-.anatomy-view { position: relative; background: #f1f5fb; }
-.anatomy-view .scene-host { height: 450px; background: #f1f5fb; position: relative; }
+.anatomy-view { position: relative; background: var(--desk-lightbox-bg); }
+.anatomy-view .scene-host { height: 450px; background: var(--desk-lightbox-bg); position: relative; }
 .anatomy-toolbar {
   height: 44px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 0 16px;
-  border-bottom: 1px solid var(--desk-line, #e1e7f2);
-  background: var(--desk-fold, #eef3fb);
+  border-bottom: 1px solid var(--desk-line);
+  background: var(--desk-fold);
 }
 .anatomy-context { display: flex; gap: 5px; }
-.anatomy-context button { font-size: 10.5px; font-weight: 550; padding: 6px 11px; border-radius: 999px; color: var(--desk-muted, #5c667a); }
-.anatomy-context button.active { background: #ffffff; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08); color: var(--desk-accent-ink, #0b47a9); font-weight: 620; }
-.anatomy-toolbar > label { display: flex; align-items: center; gap: 5px; font-size: 10.5px; color: var(--desk-ink-secondary, #384152); }
-.anatomy-toolbar input { accent-color: var(--desk-accent, #1b6ef3); width: 13px; height: 13px; }
+.anatomy-context button { font-size: 10.5px; font-weight: 550; padding: 6px 11px; border-radius: 999px; color: var(--desk-muted); }
+.anatomy-context button.active { background: var(--desk-paper); box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08); color: var(--desk-accent-ink); font-weight: 620; }
+.anatomy-toolbar > label { display: flex; align-items: center; gap: 5px; font-size: 10.5px; color: var(--desk-ink-secondary); }
+.anatomy-toolbar input { accent-color: var(--desk-accent); width: 13px; height: 13px; }
 .anatomy-annotations { position: absolute; inset: 0; pointer-events: none; }
 .anatomy-annotations svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.anatomy-annotations line { stroke: #7d8ea6; stroke-width: 0.75; opacity: 0.56; }
+.anatomy-annotations line { stroke: var(--desk-muted); stroke-width: 0.75; opacity: 0.56; }
 .anatomy-callout {
   position: absolute;
   width: 112px;
   min-height: 30px;
   padding: 6px 9px;
-  background: rgba(255, 255, 255, 0.88);
+  background: var(--desk-glass);
   backdrop-filter: blur(8px);
-  border: 1px solid var(--desk-line, #e1e7f2);
+  border: 1px solid var(--desk-line);
   border-radius: 10px;
   font-size: 10px;
-  color: var(--desk-ink-secondary, #384152);
+  color: var(--desk-ink-secondary);
   text-align: left;
   pointer-events: auto;
   box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
 }
-.anatomy-callout.active { border-color: var(--desk-accent, #1b6ef3); color: var(--desk-accent-ink, #0b47a9); background: var(--desk-accent-soft, #e8f0fe); font-weight: 600; }
+.anatomy-callout.active { border-color: var(--desk-accent); color: var(--desk-accent-ink); background: var(--desk-fold); font-weight: 600; }
 .camera-presets {
   position: absolute;
   top: 53px;
@@ -41,28 +41,28 @@
   display: flex;
   gap: 2px;
   padding: 2px;
-  border: 1px solid var(--desk-line, #e1e7f2);
+  border: 1px solid var(--desk-line);
   border-radius: 999px;
   overflow: hidden;
-  background: rgba(255, 255, 255, 0.88);
+  background: var(--desk-glass);
   backdrop-filter: blur(10px);
 }
-.camera-presets button { font-size: 9.5px; font-weight: 550; padding: 5px 10px; border-radius: 999px; color: var(--desk-muted, #5c667a); }
-.camera-presets button:hover { background: var(--desk-accent-soft, #e8f0fe); color: var(--desk-accent-ink, #0b47a9); }
+.camera-presets button { font-size: 9.5px; font-weight: 550; padding: 5px 10px; border-radius: 999px; color: var(--desk-muted); }
+.camera-presets button:hover { background: var(--desk-accent-soft); color: var(--desk-accent-ink); }
 .anatomy-detail {
   padding: 15px 18px;
-  background: var(--desk-paper, #ffffff);
+  background: var(--desk-paper);
   display: flex;
   align-items: center;
   gap: 20px;
-  border-top: 1px solid var(--desk-line, #e1e7f2);
+  border-top: 1px solid var(--desk-line);
   min-height: 85px;
 }
 .anatomy-detail > div { flex: 1; }
-.anatomy-detail strong { font-size: 12px; font-weight: 650; color: var(--desk-ink, #1a1d24); }
-.anatomy-detail p { font-size: 11px; line-height: 1.8; color: var(--desk-muted, #5c667a); margin: 5px 0 0; }
-.anatomy-detail label { font-size: 10px; color: var(--desk-muted, #5c667a); min-width: 83px; }
-.anatomy-detail input { display: block; width: 83px; height: 4px; margin-top: 12px; accent-color: var(--desk-accent, #1b6ef3); }
+.anatomy-detail strong { font-size: 12px; font-weight: 650; color: var(--desk-ink); }
+.anatomy-detail p { font-size: 11px; line-height: 1.8; color: var(--desk-muted); margin: 5px 0 0; }
+.anatomy-detail label { font-size: 10px; color: var(--desk-muted); min-width: 83px; }
+.anatomy-detail input { display: block; width: 83px; height: 4px; margin-top: 12px; accent-color: var(--desk-accent); }
 .scene-panel .scene-overlay { top: 109px; pointer-events: none; }
 .scene-panel:has(.vcg-view) .scene-overlay { top: 70px; }
 .vcg-view .camera-presets { top: 14px; }
@@ -76,6 +76,6 @@
   .anatomy-callout { font-size: 9px; }
   .camera-presets { top: 52px; }
 }
-.anatomy-credit { display: block; padding: 0 16px 12px; color: var(--desk-muted, #5c667a); font-size: 10px; line-height: 1.6; }
-.anatomy-credit a { color: var(--desk-accent, #1b6ef3); text-decoration: underline; text-underline-offset: 2px; }
+.anatomy-credit { display: block; padding: 0 16px 12px; color: var(--desk-muted); font-size: 10px; line-height: 1.6; }
+.anatomy-credit a { color: var(--desk-accent); text-decoration: underline; text-underline-offset: 2px; }
 .anatomy-view .camera-presets { top: auto; bottom: 12px; left: 14px; transform: none; z-index: 2; }
